@@ -1374,7 +1374,7 @@ body:has(.lx){margin:0;background:var(--lx-bg)}
         ' if(i==5){if(aK.w>.5&&aK.w<1.5)return rotY(p5,uTime*.15);return p5;}',
         ' if(aE.x>4.5)return p6;vec3 q=p6;if(aE.x>.5&&aE.x<1.5)q.xy+=vec2(.3827,.9239)*(.12+.12*sin(uTime*1.4))*uMotion;return rotY(q,sin(uTime*.35)*.28*uMotion);}',
         'vec3 COL(int i,out float a){',
-        ' if(i==0){if(aE.y<.5){a=.84;return WHITE;}if(aE.y<1.5){a=.9;return LIME;}a=.09;return DUST;}',
+        ' if(i==0){if(aE.y<.5){a=1.45;return vec3(1.);}if(aE.y<1.5){a=1.5;return vec3(.86,1.,.2);}a=.09;return DUST;}',
         ' if(i==1){if(aD.y<0.){a=.25;return DUST;}if(aD.y>500.){a=1.;return LIME;}',
         '  float bid=floor(aD.y),tp=fract(aD.y);vec3 c=mix(vec3(.82,.86,.9),WHITE,tp);if(bid<.5)c=WHITE;',
         '  float ph=fract(uTime*.22+h1(bid));float pos=bid>=400.?ph:1.-ph;float dd=tp-pos;float pl=bid<.5?0.:exp(-dd*dd*700.)*uMotion;',
@@ -1413,7 +1413,7 @@ body:has(.lx){margin:0;background:var(--lx-bg)}
         ' vec4 mv=modelViewMatrix*vec4(pos,1.);gl_Position=projectionMatrix*mv;',
         ' float dist=-mv.z;float fog=exp(-pow(dist*.028,2.));vA*=fog;',
         /* Marca: puntos más finos y parejos para que el borde de cada letra se lea limpio */
-        ' float vr=.6+aD.x*.8;if(i0==0)vr=mix((.5+aD.x*.22)*uWordPt,vr,ff);',
+        ' float vr=.6+aD.x*.8;if(i0==0)vr=mix((.62+aD.x*.24)*uWordPt,vr,ff);',
         ' gl_PointSize=uSize*vr*(1.+wv*1.4)*uPix/max(.5,dist);}'
       ].join('\n'),
       fragmentShader: [

@@ -99,3 +99,18 @@ Probado en 320×568, 360×640, 360×740, 390×844, 414×896, 768×1024, 1024×76
   - Razón social: Genomic Complexity SpA. RUT: 77.958.319-8. Dirección: Laurel 120, Copiapó, Región de Atacama.
   - Aparecen en el pie, en el bloque legal y en los datos estructurados (schema.org: legalName, taxID, address).
 - Celular: el logo de la sección final se ve completo y se desvanece cuando el texto de contacto sube hacia él.
+
+## Versión 10: marca más brillante y plantilla .json de Elementor
+- Inicio: los puntos de «NEUROGENOMIC» son más brillantes (blanco puro, lima más intenso y puntos algo más grandes).
+- Nuevo archivo `portada-neurogenomic.json`: plantilla de página de Elementor lista para importar. Contiene:
+  - un contenedor a ancho completo, sin márgenes, con la clase `lx-el`;
+  - el widget HTML con la versión 10 completa;
+  - el ajuste de página «Elementor Canvas» y el título oculto.
+
+### Cómo importar el .json
+1. WordPress → Plantillas → Plantillas guardadas → «Importar plantillas» → elegir `portada-neurogenomic.json` → «Importar ahora».
+2. Abrir la portada con Elementor → ícono de carpeta («Añadir plantilla») → pestaña «Mis plantillas» → «Portada Neurogenomic» → «Insertar».
+3. Borrar el contenedor antiguo para que no quede duplicado.
+4. Verificar que el diseño de página sea «Elementor Canvas» (Configuración de página → Diseño). Pulsar «Actualizar» y purgar la caché.
+
+El archivo pesa ~0,95 MB. Si el sitio rechaza la subida por tamaño, sube el límite de carga (upload_max_filesize) o usa el método de pegar el HTML en el widget.
