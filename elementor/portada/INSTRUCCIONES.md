@@ -114,3 +114,11 @@ Probado en 320×568, 360×640, 360×740, 390×844, 414×896, 768×1024, 1024×76
 4. Verificar que el diseño de página sea «Elementor Canvas» (Configuración de página → Diseño). Pulsar «Actualizar» y purgar la caché.
 
 El archivo pesa ~0,95 MB. Si el sitio rechaza la subida por tamaño, sube el límite de carga (upload_max_filesize) o usa el método de pegar el HTML en el widget.
+
+## Versión 12: el .json se importa idéntico al archivo
+- Causa: al importar plantillas, Elementor/WordPress puede borrar las barras invertidas (\) del código. El HTML tenía 6.788, casi todas en la librería 3D (Three.js). Sin ellas, la librería falla: no aparecen las partículas ni las figuras y la marca queda en letras sólidas.
+- Solución:
+  - Los 3 scripts van codificados en base64, con un cargador mínimo. El HTML ya no tiene ninguna barra invertida y la importación no puede dañarlo.
+  - El fondo oscuro de la página va dentro del propio HTML y también en los ajustes de página del .json (#050607, Elementor Canvas, título oculto).
+  - El contenedor y el widget tienen margen y relleno en cero, igual que la portada original.
+- Verificado con capturas, sección por sección, en 1280×720 y 390×844: igual a la versión anterior. También funciona simulando el borrado de barras y abriendo el archivo solo en el navegador.
