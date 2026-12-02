@@ -1,0 +1,34 @@
+/* ---------- Auditoría responsive (v15): táctil, legibilidad y tablet ---------- */
+/* CLS: el tamaño inicial de NEUROGENOMIC ya coincide con el ajuste final del script (no empuja el texto de abajo) */
+.lx-mark{font-size:clamp(54px,16.8vw,340px)}
+@media (max-width:1023px) and (orientation:portrait){.lx-mark{font-size:clamp(60px,28.5vw,300px)}}
+@media (orientation:landscape) and (max-height:560px){.lx-mark{font-size:14.45vw}}
+/* El inicio se muestra cuando su fuente ya cargó: sin salto de tamaño (CLS) */
+.lx-wait .lx-hero .lx-frame{visibility:hidden}
+/* Áreas táctiles de al menos 44 px sin mover el diseño */
+.lx-list--svc a{display:inline-block;padding:14px 0;margin:-14px 0}
+.lx-foot__l{gap:0 22px}
+.lx-foot a{display:inline-flex;align-items:center;min-height:44px}
+.lx-mail a,.lx-law a,.lx-note a{display:inline-block;padding:13px 0;margin:-13px 0}
+.lx-more a{display:inline-block;padding:15px 0;margin:-15px 0}
+.lx-list--svc a{min-width:44px}
+.lx-form__ck{min-height:44px;align-items:center}
+.lx-form button{min-width:48px;justify-content:center}
+.lx-ctas--mid{margin-top:18px}
+/* Legibilidad: nada informativo bajo 12 px */
+.lx-note,.lx-law__r{font-size:12px}
+.lx-k{font-size:12px}
+.lx-dm-res{font-size:11.5px}
+@media (max-width:1023px) and (orientation:portrait){
+  .lx-k{font-size:12px;letter-spacing:.14em}
+  .lx-rot{font-size:12px;letter-spacing:.04em}
+  .lx-flow__in{font-size:10px}
+  .lx-ctas--mid{display:none}
+}
+@media (max-width:380px) and (orientation:portrait){.lx-rot{font-size:11.5px;letter-spacing:.02em}}
+@media (orientation:landscape) and (max-height:560px){.lx-k{font-size:11px}.lx-rot{font-size:11.5px}.lx-ctas--mid{display:none}}
+/* Tablet vertical: la propuesta de valor del inicio gana tamaño frente a la marca */
+@media (min-width:600px) and (max-width:1023px) and (orientation:portrait){
+  .lx-claim{font-size:clamp(32px,4.8vw,46px)}
+  .lx-sub{font-size:18px;max-width:40ch}
+}

@@ -147,3 +147,19 @@ El archivo pesa ~0,95 MB. Si el sitio rechaza la subida por tamaño, sube el lí
   - El párrafo es más corto: «La IA ordena tus señales, las cruza con tus datos de negocio y te dice qué alternativa funcionará mejor y por qué.»
   - Los pasos quedan solo con su nombre: Sincroniza, Depura, Cruza, Predice.
 - Revisado sin superposiciones en 19 tamaños, incluidos los de las capturas del cliente (1149×718, 1497×700 y 1774×769), con el mouse en los extremos.
+
+## Versión 15: auditoría UX/responsive y rendimiento
+- Rendimiento:
+  - Three.js r128 se carga desde cdnjs en vez de ir dentro del HTML. El widget baja de 1,17 MB a 0,36 MB.
+  - La marca NEUROGENOMIC se ve desde el primer pintado (LCP).
+  - CLS 0: tamaño inicial de la marca igual al final, fuentes incrustadas con font-display:block y el inicio se muestra cuando su fuente ya cargó (máximo 1,2 s).
+- Táctil: todos los enlaces y botones con un área de 44 px o más (servicios, pie, correo, «Método», «Alcance», casilla de aceptación, botón «Enviar»).
+- Accesibilidad:
+  - El botón «Enviar» tiene nombre accesible en celular.
+  - Etiquetas informativas en 12 px como mínimo.
+- Conversión: botón «Agenda tu diagnóstico» después de «Qué puedes poner a prueba» (escritorio y tablet horizontal).
+- Tablet vertical: la propuesta de valor del inicio es más grande.
+- CSS agregado: css-auditoria-v15.css.
+- Ajustes recomendados fuera del widget (WordPress/Elementor):
+  - Desactivar Google Fonts de Elementor (Roboto y Roboto Slab no se usan).
+  - Agregar una meta description.
