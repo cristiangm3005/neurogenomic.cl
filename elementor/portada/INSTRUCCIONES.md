@@ -133,3 +133,17 @@ El archivo pesa ~0,95 MB. Si el sitio rechaza la subida por tamaño, sube el lí
   - Notebooks y monitores: 1280×720, 1280×800, 1366×768, 1440×900, 1536×864, 1920×1080, 2560×1440.
   - Celular en horizontal: 667×375, 844×390, 915×412.
   - Resultado: sin superposiciones. La única alerta, en el formulario, es el texto de ejemplo «tu@empresa.cl» dentro del campo, no una figura.
+
+## Versión 14: neurona más grande y menos brillante, bolsa y «Cómo trabajamos» más limpios
+- Neurona:
+  - Menos brillo, para que se distingan las dendritas, el soma y el axón.
+  - Más grande: el axón se ubica a la altura que deja la neurona más grande y entera en pantalla, siempre bajo el texto.
+  - El texto del capítulo 01 se alinea arriba en escritorio, para dejar más espacio a la neurona.
+  - La escena casi no gira en este capítulo, ni con el mouse, así que la neurona ya no se sale por los bordes.
+  - En celular horizontal deja libre la esquina del botón de pausa.
+- Bolsa: se eliminó la descripción de abajo («Cada círculo es una fijación…»). En pantallas de escritorio bajas la tarjeta es más compacta y no toca el indicador ni el botón de pausa.
+- Cómo trabajamos:
+  - Se eliminó la cita «Flujo basado en…».
+  - El párrafo es más corto: «La IA ordena tus señales, las cruza con tus datos de negocio y te dice qué alternativa funcionará mejor y por qué.»
+  - Los pasos quedan solo con su nombre: Sincroniza, Depura, Cruza, Predice.
+- Revisado sin superposiciones en 19 tamaños, incluidos los de las capturas del cliente (1149×718, 1497×700 y 1774×769), con el mouse en los extremos.
