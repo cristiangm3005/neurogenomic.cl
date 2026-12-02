@@ -122,3 +122,14 @@ El archivo pesa ~0,95 MB. Si el sitio rechaza la subida por tamaño, sube el lí
   - El fondo oscuro de la página va dentro del propio HTML y también en los ajustes de página del .json (#050607, Elementor Canvas, título oculto).
   - El contenedor y el widget tienen margen y relleno en cero, igual que la portada original.
 - Verificado con capturas, sección por sección, en 1280×720 y 390×844: igual a la versión anterior. También funciona simulando el borrado de barras y abriendo el archivo solo en el navegador.
+
+## Versión 13: responsive revisado en 16 dispositivos
+- Encuadre de las figuras 3D: ahora se calcula con la extensión real de cada figura (99 % de las partículas, antes 96 %), así que las puntas (batería y curva de la piel de los lentes, dendritas, órbitas) ya no rozan el texto.
+- Escritorio: separación fija de 72 px entre la figura y la columna de texto. Las figuras se escalan algo menos (92 % del espacio libre; antes 97 %).
+- Celular en horizontal: «NEUROGENOMIC» deja libre la esquina del botón de pausa.
+- Revisión nueva: oculta el texto, mide si la figura 3D pasa por esa zona (con 14 px de margen) y además revisa los choques entre textos y etiquetas.
+  - Celulares: 360×800, 390×844, 412×915.
+  - Tablets: 768×1024, 820×1180, 1024×768.
+  - Notebooks y monitores: 1280×720, 1280×800, 1366×768, 1440×900, 1536×864, 1920×1080, 2560×1440.
+  - Celular en horizontal: 667×375, 844×390, 915×412.
+  - Resultado: sin superposiciones. La única alerta, en el formulario, es el texto de ejemplo «tu@empresa.cl» dentro del campo, no una figura.
