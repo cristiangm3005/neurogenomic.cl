@@ -180,3 +180,14 @@ El archivo pesa ~0,95 MB. Si el sitio rechaza la subida por tamaño, sube el lí
    - El botón de contacto que lleva a /contacto/ dice «Elegir fecha y hora»; los demás siguen como «Agenda tu diagnóstico» (#lx-cta).
 - Con movimiento reducido activado, los resaltados cambian sin transición.
 - CSS agregado: css-coherencia-v16.css.
+
+## Versión 17: signo Ψ de Neurogenomic y logos del grupo
+- Sección final: el anillo con triángulo pasa a ser el signo de Neurogenomic, la letra griega Ψ (psi):
+  - Hecho con partículas blancas: asta, cuenco en U y remates de serifa.
+  - Mantiene el balanceo suave en 3D.
+  - En escritorio queda centrado con el título, con 60 px de aire arriba.
+- Nueva franja «Genomic Industries · Empresas del grupo» sobre el pie, con los 7 logos de la propuesta de rediseño:
+  - Genomic Industries, Neurogenomic, Metal Genomic, Scalagenomic, AllFirstDiscovery, Genoticias y Outly.
+  - Recortados de la imagen de la propuesta, en WebP (38 KB en total), incrustados en el HTML y con texto alternativo.
+  - 7 columnas en escritorio, 4 en tablet y 2 en celular (el último, centrado).
+  - Los archivos sueltos están en elementor/portada/logos/.
