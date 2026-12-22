@@ -1,0 +1,32 @@
+/* ---------- Coherencia texto–animación (v16) ---------- */
+/* La palabra, el paso o la fila activa se enciende junto con su parte del dibujo */
+.ng-sig{transition:color .3s var(--lx-out),box-shadow .3s var(--lx-out)}
+.ng-sig.is-on{color:var(--lx-lime);box-shadow:inset 0 -2px 0 var(--lx-lime)}
+.lx-flow__steps li{animation:none}
+.lx-flow__steps li{transition:background-color .3s var(--lx-out),border-color .3s var(--lx-out)}
+.lx-flow__steps li.is-on{border-top-color:var(--lx-lime);background:rgba(200,255,0,.08)}
+.lx-flow__steps li.is-on strong{color:var(--lx-lime)}
+.lx-sec[data-st="4"] .lx-list--svc li,.lx-sec[data-st="5"] .lx-list li{position:relative;transition:color .3s var(--lx-out)}
+.lx-sec[data-st="4"] .lx-list--svc li::before,.lx-sec[data-st="5"] .lx-list li::before{content:"";position:absolute;left:-12px;top:6px;bottom:6px;width:2px;background:var(--lx-lime);transform:scaleY(0);transform-origin:50% 0;transition:transform .3s var(--lx-out)}
+.lx-sec[data-st="4"] .lx-list--svc li.is-on::before,.lx-sec[data-st="5"] .lx-list li.is-on::before{transform:scaleY(1)}
+.lx-sec[data-st="4"] .lx-list--svc li.is-on strong a,.lx-sec[data-st="5"] .lx-list li.is-on strong{color:var(--lx-lime)}
+.lx-lbl span{transition:opacity .3s var(--lx-out),transform .3s var(--lx-out),background-color .3s var(--lx-out),color .3s var(--lx-out),border-color .3s var(--lx-out)}
+@media (max-width:1023px) and (orientation:portrait){
+  .lx-sec[data-st="5"] .lx-list li::before{display:none}
+  .lx-sec[data-st="5"] .lx-list li{transition:border-color .3s var(--lx-out),background-color .3s var(--lx-out)}
+  .lx-sec[data-st="5"] .lx-list li.is-on{border-color:var(--lx-lime);background:rgba(200,255,0,.12)}
+  .lx-sec[data-st="4"] .lx-list--svc li::before{left:-8px}
+}
+@media (orientation:landscape) and (max-height:560px){.lx-sec[data-st="4"] .lx-list--svc li::before{left:-8px}}
+/* Celular: el velo oscuro cubre solo el texto; la figura, apoyada justo encima, se ve con brillo pleno */
+@media (max-width:1023px) and (orientation:portrait){
+  .lx-sec .lx-frame::before{background:linear-gradient(0deg,rgba(5,6,7,.96) 0%,rgba(5,6,7,.9) calc(var(--ng-tt,46%) - 6%),rgba(5,6,7,.55) var(--ng-tt,46%),transparent calc(var(--ng-tt,46%) + 3%))!important}
+}
+/* Indicador flotante: solo número y avance (el nombre ya está en el subtítulo de cada capítulo) */
+.lx-hud__n{display:none}
+/* Demostración: mismo margen y columna de texto que el resto de los capítulos */
+@media (orientation:landscape) and (min-width:900px) and (min-height:561px){
+  .lx-demo .lx-frame{grid-template-columns:minmax(0,min(600px,46vw)) auto;justify-content:space-between;padding-left:var(--lx-gut);padding-right:calc(var(--lx-gut) + 40px)}
+  .lx-demo .lx-txt{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){.ng-sig,.lx-flow__steps li,.lx-list li,.lx-list li::before,.lx-lbl span{transition:none!important}}

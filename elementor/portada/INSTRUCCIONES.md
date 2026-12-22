@@ -163,3 +163,20 @@ El archivo pesa ~0,95 MB. Si el sitio rechaza la subida por tamaño, sube el lí
 - Ajustes recomendados fuera del widget (WordPress/Elementor):
   - Desactivar Google Fonts de Elementor (Roboto y Roboto Slab no se usan).
   - Agregar una meta description.
+
+## Versión 16: coherencia entre texto y animación (Fase 2 aprobada)
+1. Celular: la figura se apoya sobre el texto. La separación medida es de 16 a 40 px; antes había 135–184 px vacíos. Las figuras son más grandes y el velo oscuro cubre solo el texto, así que se ven con brillo pleno.
+2. Texto y figura se encienden juntos con el scroll:
+   - 02 Qué medimos: «el movimiento de los ojos», «las expresiones faciales» y «la respuesta electrodérmica» se subrayan en lima junto con su etiqueta (Mirada / Rostro / Piel), y esa parte del dibujo brilla más.
+   - 03 Cómo trabajamos: Sincroniza → Depura → Cruza → Predice avanzan con el scroll (antes, un ciclo de 4 s), con 4 etiquetas nuevas en la esfera y la parte correspondiente destacada.
+   - 04 Servicios: la fila activa (línea lima y nombre en lima) coincide con el punto encendido de la rueda. Al pasar el mouse o el foco por una fila, se enciende su punto.
+   - 05 Qué puedes evaluar: Packaging → Campañas → Web → Marca, con su etiqueta en la órbita.
+3. Escritorio: cada figura queda a 64 px de la columna de texto y centrada en altura con el texto, sin salirse de la pantalla.
+4. Menos scroll vacío: capítulos de 160vh (antes 210vh) e inicio de 140vh (antes 175vh). El texto del inicio sigue visible mientras la marca se desarma.
+5. Consistencia:
+   - La demo usa el mismo margen que el resto; su subtítulo pasa a «02 / 05 Demostración · eye tracking».
+   - El indicador flotante muestra solo el número y el avance, y ya no dice «Neurona».
+   - Un solo término: «respuesta electrodérmica».
+   - El botón de contacto que lleva a /contacto/ dice «Elegir fecha y hora»; los demás siguen como «Agenda tu diagnóstico» (#lx-cta).
+- Con movimiento reducido activado, los resaltados cambian sin transición.
+- CSS agregado: css-coherencia-v16.css.
